@@ -1,0 +1,9 @@
+video_processing:
+  segment_duration: 3  # seconds per sign
+  min_confidence: 0.7
+  
+model:
+  batch_size: 32
+  epochs: 100
+  learning_rate: 0.001
+  early_stopping_patience: 10
